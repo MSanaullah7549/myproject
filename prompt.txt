@@ -1,0 +1,35 @@
+project/
+│
+├── public/
+│   ├── index.html
+│   ├── about.html
+│   ├── services.html
+│   ├── features.html
+│   ├── projects.html
+│   ├── team.html
+│   ├── testimonials.html
+│   ├── contact.html
+│   ├── login.html
+│   ├── register.html
+│   └── dashboard.html
+|   
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+├── routes/
+│   ├── auth.js
+│   └── contact.js
+│
+├── config/
+│   └── db.js
+│
+├── middleware/
+│   └── authMiddleware.js
+│
+├── server.js
+├── package.json
+└── database.sql

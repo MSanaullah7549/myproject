@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects - MyWeb</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.4.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-87GzwB5/oGYD6zvLDADnfnI4ZBtxUg0CwqSXh2ek5xs1A4u5dKPCz0buk3T7xv6e" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">MyWeb</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html" class="btn-login">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Projects Section -->
+    <section class="projects-section">
+        <div class="container">
+            <h1>Our Recent Projects</h1>
+            <p class="section-subtitle">Showcasing our best work and success stories</p>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterProjects('all')">All</button>
+                <button class="filter-btn" onclick="filterProjects('web')">Web</button>
+                <button class="filter-btn" onclick="filterProjects('mobile')">Mobile</button>
+                <button class="filter-btn" onclick="filterProjects('design')">Design</button>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200" alt="E-Commerce Platform">
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Full-stack e-commerce solution with payment integration and inventory management.</p>
+                        <span class="project-tag">Web Development</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200" alt="Fitness Tracker App">
+                    </div>
+                    <div class="project-info">
+                        <h3>Fitness Tracker App</h3>
+                        <p>Mobile app for tracking workouts, nutrition, and health metrics.</p>
+                        <span class="project-tag">Mobile Development</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="design">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200" alt="Brand Identity">
+                    </div>
+                    <div class="project-info">
+                        <h3>Brand Identity Design</h3>
+                        <p>Complete brand overhaul including logo, colors, and visual guidelines.</p>
+                        <span class="project-tag">UI/UX Design</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200" alt="CMS Portal">
+                    </div>
+                    <div class="project-info">
+                        <h3>Content Management System</h3>
+                        <p>Custom CMS for managing digital content with advanced permissions.</p>
+                        <span class="project-tag">Web Development</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200" alt="Social Network">
+                    </div>
+                    <div class="project-info">
+                        <h3>Social Network Platform</h3>
+                        <p>Real-time social networking application with messaging and notifications.</p>
+                        <span class="project-tag">Mobile Development</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="design">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200" alt="UI Kit">
+                    </div>
+                    <div class="project-info">
+                        <h3>Design System & UI Kit</h3>
+                        <p>Comprehensive design system with reusable components and documentation.</p>
+                        <span class="project-tag">UI/UX Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 MyWeb. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.4.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-6rVuWkU4k6i03xQ8P7lNVVhfShj3hpiH8ObMwwhuyBjW/+nSpDGrxfsBYnK4x0F7" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
+
